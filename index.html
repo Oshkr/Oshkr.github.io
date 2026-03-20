@@ -1,39 +1,85 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Oskar Kristoffersen</title>
-  <link rel="stylesheet" type="text/css" href="stylesheet.css">
+<title>Oskar Kristoffersen</title>
+<meta name="description" content="Oskar Kristoffersen: PhD student in Computer Vision at DTU Copenhagen.">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css">
+<link rel="stylesheet" type="text/css" href="style/index.css" />
 </head>
-
 <body>
-  <h1>Oskar Kristoffersen</h1>
-  <img src="images/Oskar_fancy.JPG" alt="Oskar Kristoffersen" width="200" height="200">
+<section class="container-fluid me-background">
+<div class="container-center pt-2">
+<div class="float-left pr-5 pb-3">
+<img class="me-image" alt="profile photo" src="assets/Oskar_fancy.JPG" style="width:250px;height:250px;object-fit:cover;">
+</div>
+<h1>Oskar Kristoffersen</h1>
+<p>
+<a href="mailto:ofhkr@dtu.dk">EMAIL</a> |
+<a target="_blank" href="assets/resume.pdf">RÉSUMÉ</a> |
+<a target="_blank" href="https://github.com/Oshkr">GITHUB</a> |
+<a target="_blank" href="https://www.linkedin.com/in/oskar-kristoffersen/">LINKEDIN</a> |
+<a target="_blank" href="https://scholar.google.com/citations?user=rE3QwMQAAAAJ&hl=en">SCHOLAR</a>
+</p>
+<p>
+I am a Ph.D. student in Computer Science at the Technical University of Denmark (<span style="font-weight: bold">DTU</span>), in Copenhagen.
+I am working under the supervision of
+<a target="_blank" href="https://mortenhannemose.github.io/">Associate Prof. Morten Rieger Hannemose</a>,
+<a target="_blank" href="https://www.imm.dtu.dk/~abda/">Prof. Anders Bjorholm Dahl</a> and
+<a target="_blank" href="https://orbit.dtu.dk/en/persons/john-peter-merryman-boncori/">Prof. John Peter Merryman Boncori</a>.
+My research focuses on geo-spatial understanding, where I am especially interested in geolocalization, multimodality, and how it may be applied to crowd analysis.
+I like building new datasets to train better models and inspire new research directions.
+</p>
+</div>
+</section>
+<div class="container-fluid container-center container-main">
 
-  <p>
-    I am a Ph.D. student in computer science at DTU, in Copenhagen. I am working
-    under the supervision of <a href="https://mortenhannemose.github.io/">Associate Prof. Morten Rieger Hannemose</a>, <a
-    href="https://www.imm.dtu.dk/~abda/">Prof. Anders Bjorholm Dahl</a> and 
-    <a href="https://orbit.dtu.dk/en/persons/john-peter-merryman-boncori/"> Prof. John Peter Merryman Boncori</a>.
-    My research focuses on Computer Vision in remote sensing, geo-spatial understanding and crowd counting.
-  </p>
+<!-- -------------------------------------------------------------------------------------------------------------------------- -->
+<!-- -------------------------------------------------------------------------------------------------------------------------- -->
+<!-- -------------------------------------------------------------------------------------------------------------------------- -->
 
-  <p>
-    You can reach me out via email: ofhkr [at] dtu [dot] dk<br>
-    <!-- <a href="https://scholar.google.com/citations?user=SdQ_lIIAAAAJ&hl=en">Google Scholar</a> | -->
-    <a href="https://github.com/Oshkr">GitHub</a> |
-    <a href="https://www.linkedin.com/in/oskar-kristoffersen/">LinkedIn</a>
-  </p>
+<section class="mb-5">
+<h3 class="pb-2">Publications</h3>
 
-  <h2>Publications</h2>
+<div class="row align-items-center pb-4">
+<div class="col-sm-3 pub-image-cell">
+<a target="_blank" href="MMLandmarks">
+<img class="img-fluid pub-image" alt="MMLandmarks" src="assets/2026_cvpr_MMlandmarks.png" style="padding-left:0%;padding-right:0%"></a>
+</div>
+<div class="col-sm-9 py-3">
+<p class="pub-text-title pub-text-p">MMLandmarks: a Cross-View Instance-Level Benchmark for Geo-Spatial Understanding</p>
+<p class="pub-text-authors pub-text-p">
+<b class="myname">Oskar Kristoffersen</b>, Alba R. Sánchez, Morten R. Hannemose, Anders B. Dahl, Dim P. Papadopoulos</p>
+<p class="pub-text-p">CVPR 2026</p>
+<a target="_blank" href="https://mmlandmarks.compute.dtu.dk/">Website</a> |
+<a target="_blank" href="https://arxiv.org/abs/2512.17492">ArXiv</a> |
+<!-- <a target="_blank" href="https://openaccess.thecvf.com/content/CVPR2024/papers/Berton_EarthLoc_Astronaut_Photography_Localization_by_Indexing_Earth_from_Space_CVPR_2024_paper.pdf">Proceedings</a> | -->
+<!-- <a target="_blank" href="https://github.com/gmberton/EarthLoc">Code and Data</a> | -->
+<a data-target="#bib_cvpr2026_MMLandmarks" data-toggle="collapse">Bibtex</a>
+<div class="collapse out" id="bib_cvpr2026_MMLandmarks">
+<div class="card card-body bibtex">
+<pre>@InProceedings{Kristoffersen_2026_MMLandmarks,
+  author    = {Oskar Kristoffersen and Alba Reinders and Morten R. Hannemose and Anders B. Dahl and Dim P. Papadopoulos},
+  title     = {MMLandmarks: a Cross-View Instance-Level Benchmark for Geo-Spatial Understanding},
+  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  month     = {June},
+  year      = {2026},
+}
+</pre>
+</div>
+</div>
+</div>
+</div>
 
-  <!-- <p>
-    <strong>MMLandmarks: a Cross-View Instance-Level Benchmark for Geo-Spatial Understanding</strong><br>
-    <strong>Oskar Kristoffersen</strong>, Alba R. Sánchez, Morten R. Hannemose, Anders B. Dahl, Dim P. Papadopoulos<br>
-    <a href="https://arxiv.org/">arXiv</a>, 2025
-  </p> -->
+<!-- -------------------------------------------------------------------------------------------------------------------------- -->
+
+</div>
+<footer>Template kindly provided by <a href="https://gmberton.github.io/">Gabriele Berton</a>, based on <a href="https://psarlin.com/">Paul-Edouard Sarlin</a>'s design.</footer>
+<script src="https://code.jquery.com/jquery-3.4.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"></script>
 </body>
-
 </html>
